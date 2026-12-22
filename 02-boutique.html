@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecobazar - Organic shop</title>
+    <link re="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <!------en tete-->
+    <header class="header">
+        <div>
+            <img src="images/icones/location.svg" alt="location">
+            <p>
+                Store Location: Lincoln - 344, Illinois, Chicago, USA </p>
+        </div>
+        <div class="header-option">
+            <select name="languade" aria-label="languague">
+                <option value="en">Eng</option>
+                <option value="fr">Fr</option>
+            </select>
+            <select name="currency" aria-label="currency">
+                <option value="usd">USD</option>
+                <option value="eur">EUR</option>
+            </select>
+            <div class="account">
+                <a href="#">Sing In</a>
+                <span>/</span>
+                <a href="#">Sing Up</a>
+            </div>
+        </div>
+
+        <div class="header-middle">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logos/logo-shopery.jpg" alt="Ecobazar">
+                </a>
+            </div>
+            <from class="search-form">
+                <img src="images/icones/Search.svg" alt="">
+                <input type="search" name="search" placeholder="search" aria-label="search">
+                <button type="submit">Search</button>
+            </from>
+            <div class="header-action">
+                <a href="#">
+                    <img src="images/icones/Heart.svg" alt="Favorites">
+                </a>
+                <a href="cart.html" class="shopping-cart">
+                    <img src="images/icones/shopping-bag.svg" alt="cart">
+                    <div>
+                        <p>Shoppong cart :</p>
+                        <strong>$57.00</strong>
+                    </div>
+                </a>
+            </div>
+
+            <div class="header-bottom">
+                <nav class="navigation">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="#">Pages</a>
+                    <a href="#">Blog</a>
+                    <a href="#">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </nav>
+                <div class="telephone">
+                    <img src="images/icones/phone.svg" alt="">
+                    <a href="tel:+12195550114">(219) 555-0114</a>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <!-- ========== BREADCRUMB ========== -->
+
+        <section class="breadcrumb">
+
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+
+                <a href="index.html">
+                    <img src="images/icones/home.svg" alt="Home">
+                </a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <a href="02-boutique.html">Categories</a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <span class="breadcrumb-active" aria-current="page">
+                    Vegetables
+                </span>
+
+            </nav>
+
+        </section>
+        <!-- ========== SHOP SECTION ========== -->
+
+        <section class="shop-section">
+
+            <aside class="shop-sidebar">
+
+                <button type="button" class="filter-button">
+
+                    <img src="images/icones/filter.svg" alt="">
+
+                </button>
+
+                <!-- ========== ALL CATEGORIES ========== -->
+
+                <div class="filter-group">
+
+                    <div class="filter-title">
+                        <h3>All Categories</h3>
+                        <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+
+                    <div class="category-options">
+
+                        <label>
+                            <input type="radio" name="category" value="fruit">
+                            Fresh Fruit (25) (134)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="category" value="vegetables" checked>
+                            Vegetables (150)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="category" value="cooking">
+                            Cooking (54)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="category" value="snacks">
+                            Snacks (47)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="category" value="beverages">
+                            Beverages (43)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="category" value="beauty">
+                            Beauty &amp; Health (38)
+                        </label>
+
+                        <label>
+                            <input type="radio" name="category" value="bakery">
+                            Bread &amp; Bakery (15)
+                        </label>
+
+                    </div>
+
+                </div>
+                <!-- ========== PRICE ========== -->
+
+                <div class="filter-group">
+
+                    <div class="filter-title">
+                        <h3>Price</h3>
+                        <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+
+                    <div class="price-range">
+
+                        <input type="range" name="min-price" min="0" max="2000" value="50" aria-label="Minimum price">
+
+                        <input type="range" name="max-price" min="0" max="2000" value="1500" aria-label="Maximum price">
+
+                    </div>
+
+                    <p>Price: <strong>50 — 1,500</strong></p>
+
+                </div>
+                <!-- ========== RATING ========== -->
+
+                <div class="filter-group">
+
+                    <div class="filter-title">
+                        <h3>Rating</h3>
+                        <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+
+                    <div class="rating-options">
+
+                        <label>
+                            <input type="checkbox" name="rating" value="5">
+                            <span class="rating-stars">★★★★★</span>
+                            <span>5.0</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="rating" value="4" checked>
+                            <span class="rating-stars">★★★★☆</span>
+                            <span>4.0 &amp; up</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="rating" value="3">
+                            <span class="rating-stars">★★★☆☆</span>
+                            <span>3.0 &amp; up</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="rating" value="2">
+                            <span class="rating-stars">★★☆☆☆</span>
+                            <span>2.0 &amp; up</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="rating" value="1">
+                            <span class="rating-stars">★☆☆☆☆</span>
+                            <span>1.0 &amp; up</span>
+                        </label>
+
+                    </div>
+
+                </div>
+                <!-- ========== POPULAR TAG ========== -->
+
+                <div class="filter-group">
+
+                    <div class="filter-title">
+                        <h3>Popular Tag</h3>
+                        <i class="fa-solid fa-chevron-up"></i>
+                    </div>
+
+                    <div class="popular-tags">
+
+                        <button type="button" class="tag">Healthy</button>
+
+                        <button type="button" class="tag active">Low fat</button>
+
+                        <button type="button" class="tag">Vegetarian</button>
+
+                        <button type="button" class="tag">Kid foods</button>
+
+                        <button type="button" class="tag">Vitamins</button>
+
+                        <button type="button" class="tag">Bread</button>
+
+                        <button type="button" class="tag">Meat</button>
+
+                        <button type="button" class="tag">Snacks</button>
+
+                        <button type="button" class="tag">Tiffin</button>
+
+                        <button type="button" class="tag">Launch</button>
+
+                        <button type="button" class="tag">Dinner</button>
+
+                        <button type="button" class="tag">Breackfast</button>
+
+                        <button type="button" class="tag">Fruit</button>
+
+                    </div>
+
+                </div>
+                <!-- ========== DISCOUNT BANNER ========== -->
+
+                <div class="sidebar-banner">
+
+                    <h3><span>79%</span> Discount</h3>
+
+                    <p>on your first order</p>
+
+                    <a href="02-boutique.html" class="sidebar-shop-link">
+                        Shop Now
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+                <!-- ========== SALE PRODUCTS ========== -->
+
+                <section class="sale-products">
+
+                    <h3>Sale Products</h3>
+
+                    <div class="sale-products-list">
+
+                        <!-- Produit 1 -->
+
+                        <article class="sale-product-card">
+
+                            <img src="images/produits/red-capsicum.jpg" alt="Red Capsicum">
+
+                            <div class="sale-product-info">
+
+                                <h4>Red Capsicum</h4>
+
+                                <div class="product-price">
+                                    <span>$32.00</span>
+                                    <del>$20.99</del>
+                                </div>
+
+                                <div class="product-rating">
+                                    ★★★★☆
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Produit 2 -->
+
+                        <article class="sale-product-card">
+
+                            <img src="images/produits/Surjapur Mango.jpg" alt="Fresh Mango">
+
+                            <div class="sale-product-info">
+
+                                <h4>Chanise Cabbage</h4>
+
+                                <div class="product-price">
+                                    <span>$24.00</span>
+                                    <del>$20.99</del>
+                                </div>
+
+                                <div class="product-rating">
+                                    ★★★★☆
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Produit 3 -->
+
+                        <article class="sale-product-card">
+
+                            <img src="images/produits/Green Capsicum.jpg" alt="Green Capsicum">
+
+                            <div class="sale-product-info">
+
+                                <h4>Green Capsicum</h4>
+
+                                <div class="product-price">
+                                    <span>$32.00</span>
+                                    <del>$20.99</del>
+                                </div>
+
+                                <div class="product-rating">
+                                    ★★★★☆
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+            </aside>
+            <!-- ========== SHOP TOOLBAR ========== -->
+
+            <div class="shop-toolbar">
+
+                <div class="sort-by">
+
+                    <label for="sort">Sort by:</label>
+
+                    <select name="sort" id="sort">
+
+                        <option value="latest">Latest</option>
+
+                        <option value="popularity">Popularity</option>
+
+                        <option value="price-low">Price: Low to High</option>
+
+                        <option value="price-high">Price: High to Low</option>
+
+                    </select>
+
+                </div>
+
+                <p class="results-count">
+                    <strong>52</strong> Results Found
+                </p>
+
+            </div>
+            <!-- ========== SHOP PRODUCTS ========== -->
+
+            <div class="products-grid shop-products-grid">
+
+                <!-- PRODUIT 1 : BIG POTATOS -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Big Potatoes.jpg" alt="Potatoes">
+
+                    <div class="product-info">
+
+                        <h3>Big Potatos</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add potatoes to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 2 : CHINESE CABBAGE -->
+
+                <article class="product-card">
+
+                    <a href="product.html">
+                        <img src="images/produits/Chinese cabbage.jpg" alt="Chinese Cabbage">
+                    </a>
+
+                    <div class="product-actions">
+
+                        <button type="button" class="favorite" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <a href="03-produit.html" class="quick-view" aria-label="View Chinese Cabbage">
+                            <i class="fa-regular fa-eye"></i>
+                        </a>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>
+                            <a href="03-produit.html">Chanise Cabbage</a>
+                        </h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add cabbage to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 3 : LADIES FINGER -->
+
+                <article class="product-card">
+
+                    <span class="stock-badge">Out of Stock</span>
+
+                    <img src="images/produits/Corn.jpg" alt="Corn">
+
+                    <div class="product-info">
+
+                        <h3>Ladies Finger</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                            <del>$20.99</del>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Product unavailable" disabled>
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 4 : EGGPLANT -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Eggplant.jpg" alt="Eggplant">
+
+                    <div class="product-info">
+
+                        <h3>Eggplant</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add eggplant to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 5 : FRESH CAULIFLOWER -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Fresh Cauliflower.jpg" alt="Fresh Cauliflower">
+
+                    <div class="product-info">
+
+                        <h3>Fresh Cauliflower</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add cauliflower to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 6 : GREEN APPLE -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/green apple.jpg" alt="Green Apple">
+
+                    <div class="product-info">
+
+                        <h3>Green Apple</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add green apple to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 7 : GREEN CAPSICUM -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Green Capsicum.jpg" alt="Green Capsicum">
+
+                    <div class="product-info">
+
+                        <h3>Green Capsicum</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add green capsicum to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 8 : GREEN CHILI -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Green Chili.jpg" alt="Green Chili">
+
+                    <div class="product-info">
+
+                        <h3>Green Chili</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add green chili to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 9 : GREEN CUCUMBER -->
+
+                <article class="product-card">
+
+                    <span class="sale-badge">Sale 50%</span>
+
+                    <img src="images/produits/green-cucumber.jpg" alt="Green Cucumber">
+
+                    <div class="product-info">
+
+                        <h3>Green Cucumber</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                            <del>$20.99</del>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add cucumber to cart">
+                            <img src="images/icones/secure-payment.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 10 : GREEN LITTUCE -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Green lecttuce.jpg" alt="Green Lettuce">
+
+                    <div class="product-info">
+
+                        <h3>Green Littuce</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add lettuce to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 11 : LADIES FINGER -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/okra.jpg" alt="Okra">
+
+                    <div class="product-info">
+
+                        <h3>Ladies Finger</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add okra to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 12 : RED CAPSICUM -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/red-capsicum.jpg" alt="Red Capsicum">
+
+                    <div class="product-actions">
+
+                        <button type="button" class="favorite" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button type="button" class="quick-view" aria-label="View red capsicum">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Green Capsicum</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add red capsicum to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 13 : RED CHILI -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Red Chili.jpg" alt="Red Chili">
+
+                    <div class="product-info">
+
+                        <h3>Red Chili</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add red chili to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 14 : RED TOMATO -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Red Tomatos.jpg" alt="Red Tomato">
+
+                    <div class="product-info">
+
+                        <h3>Red Tomato</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add tomato to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUIT 15 : FRESH MANGO -->
+
+                <article class="product-card">
+
+                    <img src="images/produits/Surjapur Mango.jpg" alt="Fresh Mango">
+
+                    <div class="product-info">
+
+                        <h3>Fresh Mango</h3>
+
+                        <div class="product-price">
+                            <span>$14.99</span>
+                        </div>
+
+                        <div class="product-rating">★★★★☆</div>
+
+                        <button type="button" class="add-to-cart" aria-label="Add mango to cart">
+                            <img src="images/icones/shopping-bag.svg" alt="">
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+            <!-- ========== PAGINATION ========== -->
+
+            <nav class="pagination" aria-label="Product pages">
+
+                <button type="button" class="pagination-arrow" aria-label="Previous page" disabled>
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <a href="boutique.html" class="page-number active" aria-current="page">1</a>
+
+                <button type="button" class="page-number">2</button>
+
+                <button type="button" class="page-number">3</button>
+
+                <button type="button" class="page-number">4</button>
+
+                <button type="button" class="page-number">5</button>
+
+                <span class="pagination-dots">...</span>
+
+                <button type="button" class="page-number">21</button>
+
+                <button type="button" class="pagination-arrow" aria-label="Next page">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </nav>
+
+
+
+        </section>
+    </main>
+    <!-- ========== FOOTER ========== -->
+
+    <footer class="footer">
+
+        <!-- ========== NEWSLETTER ========== -->
+
+        <section class="newsletter">
+
+            <div class="newsletter-info">
+                <h2>Subcribe our Newsletter</h2>
+
+                <p>
+                    Pellentesque eu nibh eget mauris congue mattis
+                    mattis nec tellus. Phasellus imperdiet elit eu magna.
+                </p>
+            </div>
+
+            <form class="newsletter-form">
+
+                <input type="email" name="email" placeholder="Your email address" aria-label="Your email address"
+                    required>
+
+                <button type="submit">Subscribe</button>
+
+            </form>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="Pinterest">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========== FOOTER TOP ========== -->
+
+        <div class="footer-top">
+
+            <!-- COLONNE 1 : ECOBAZAR -->
+
+            <div class="footer-about">
+
+                <a href="index.html">
+                    <img src="images/logos/logo-shopery.jpg" alt="Ecobazar">
+                </a>
+
+                <p>
+                    Morbi cursus porttitor enim lobortis molestie.
+                    Duis gravida turpis dui, eget bibendum magna
+                    congue nec.
+                </p>
+
+                <div class="footer-contact">
+
+                    <a href="tel:+12195550114">
+                        (219) 555-0114
+                    </a>
+
+                    <span>or</span>
+
+                    <a href="mailto:Proxy@gmail.com">
+                        Proxy@gmail.com
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLONNE 2 : MY ACCOUNT -->
+
+            <div class="footer-column">
+
+                <h3>My Account</h3>
+
+                <ul>
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Order History</a></li>
+                    <li><a href="cart.html">Shoping Cart</a></li>
+                    <li><a href="#">Wishlist</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 3 : HELPS -->
+
+            <div class="footer-column">
+
+                <h3>Helps</h3>
+
+                <ul>
+                    <li><a href="05-contact.html">Contact</a></li>
+                    <li><a href="#">Faqs</a></li>
+                    <li><a href="#">Terms &amp; Condition</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 4 : PROXY -->
+
+            <div class="footer-column">
+
+                <h3>Proxy</h3>
+
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="02-boutique.html">Shop</a></li>
+                    <li><a href="03-produit.html">Product</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 5 : CATEGORIES -->
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Fruit &amp; Vegetables
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Meat &amp; Fish
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Bread &amp; Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Beauty &amp; Health
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- ========== FOOTER BOTTOM ========== -->
+
+        <div class="footer-bottom">
+
+            <p>
+                Ecobazar eCommerce &copy; 2021. All Rights Reserved
+            </p>
+
+            <div class="payment-methods">
+
+                <img src="images/logos/apple-pay.svg" alt="Apple Pay">
+
+                <img src="images/logos/visa.svg" alt="Visa">
+
+                <img src="images/logos/discover.svg" alt="Discover">
+
+                <img src="images/logos/mastercard.svg" alt="Mastercard">
+
+                <img src="images/logos/payment-secure.svg" alt="Secure Payment">
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
+
+
+
+
+</body>
+
+</html>
