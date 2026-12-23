@@ -4,68 +4,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecobazar - shopping cart</title>
-    <link re="stylesheet" href="css/style.css">
+    <title>Ecobazar - Shopping Cart</title>
+
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
-    <!------en tete-->
+
+    <!-- HEADER -->
+
     <header class="header">
-        <div>
-            <img src="images/icones/location.svg" alt="location">
-            <p>
-                Store Location: Lincoln - 344, Illinois, Chicago, USA </p>
-        </div>
-        <div class="header-option">
-            <select name="languade" aria-label="languague">
-                <option value="en">Eng</option>
-                <option value="fr">Fr</option>
-            </select>
-            <select name="currency" aria-label="currency">
-                <option value="usd">USD</option>
-                <option value="eur">EUR</option>
-            </select>
-            <div class="account">
-                <a href="#">Sing In</a>
-                <span>/</span>
-                <a href="#">Sing Up</a>
+
+        <div class="header-top">
+
+            <div class="location">
+                <img src="images/icones/location.svg" alt="Location">
+                <p>Store Location: Lincoln - 344, Illinois, Chicago, USA</p>
             </div>
+
+            <div class="header-options">
+
+                <select name="language" aria-label="Language">
+                    <option value="en">Eng</option>
+                    <option value="fr">Fr</option>
+                </select>
+
+                <select name="currency" aria-label="Currency">
+                    <option value="usd">USD</option>
+                    <option value="eur">EUR</option>
+                </select>
+
+                <div class="account">
+                    <a href="#">Sign In</a>
+                    <span>/</span>
+                    <a href="#">Sign Up</a>
+                </div>
+
+            </div>
+
         </div>
 
         <div class="header-middle">
+
             <div class="logo">
                 <a href="index.html">
                     <img src="images/logos/logo-shopery.jpg" alt="Ecobazar">
                 </a>
             </div>
-            <from class="search-form">
+
+            <form class="search-form">
                 <img src="images/icones/Search.svg" alt="">
-                <input type="search" name="search" placeholder="search" aria-label="search">
+                <input type="search" name="search" placeholder="Search" aria-label="Search">
                 <button type="submit">Search</button>
-            </from>
-            <div class="header-action">
+            </form>
+
+            <div class="header-actions">
+
                 <a href="#">
                     <img src="images/icones/Heart.svg" alt="Favorites">
                 </a>
-                <a href="cart.html" class="shopping-cart">
-                    <img src="images/icones/shopping-bag.svg" alt="cart">
-                    <div>
-                        <p>Shoppong cart :</p>
-                        <strong>$57.00</strong>
+
+                <a href="cart.html" class="shopping-cart" aria-current="page">
+
+                    <img src="images/icones/shopping-bag.svg" alt="Cart">
+
+                    <div class="cart-info">
+                        <p>Shopping cart:</p>
+                        <strong>$84.00</strong>
                     </div>
+
                 </a>
+
             </div>
 
-            <div class="header-bottom">
+        </div>
+
+        <div class="header-bottom">
+
+            <div class="container">
+
                 <nav class="navigation">
                     <a href="index.html">Home</a>
-                    <a href="shop.html">Shop</a>
+                    <a href="02-boutique.html">Shop</a>
                     <a href="#">Pages</a>
                     <a href="#">Blog</a>
                     <a href="#">About Us</a>
-                    <a href="contact.html">Contact Us</a>
+                    <a href="05-contact.html">Contact Us</a>
                 </nav>
+
                 <div class="telephone">
                     <img src="images/icones/phone.svg" alt="">
                     <a href="tel:+12195550114">(219) 555-0114</a>
@@ -74,366 +101,306 @@
             </div>
 
         </div>
+
     </header>
+
     <main>
 
-    <!-- ========================================
-                 BREADCRUMB
-    ========================================= -->
+        <!-- BREADCRUMB -->
 
-    <section class="breadcrumb">
+        <section class="breadcrumb">
 
-        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
 
-            <a href="index.html">
-                <img src="images/icones/home.svg" alt="Home">
-            </a>
+                <a href="index.html">
+                    <img src="images/icones/home.svg" alt="Home">
+                </a>
 
-            <i class="fa-solid fa-chevron-right"></i>
+                <i class="fa-solid fa-chevron-right"></i>
 
-            <span class="breadcrumb-active" aria-current="page">
-                Shopping cart
-            </span>
+                <span class="breadcrumb-active" aria-current="page">
+                    Shopping Cart
+                </span>
 
-        </nav>
+            </nav>
 
-    </section>
+        </section>
 
+        <!-- SHOPPING CART -->
 
-    <!-- ========================================
-                 SHOPPING CART
-    ========================================= -->
+        <section class="cart-section">
 
-    <section class="cart-section">
+            <h1>My Shopping Cart</h1>
 
-        <h1>My Shopping Cart</h1>
+            <div class="cart-layout">
 
-        <div class="cart-layout">
+                <!-- Cart Content -->
 
+                <div class="cart-content">
 
-            <!-- =================================
-                     COLONNE DE GAUCHE
-            ================================== -->
+                    <div class="cart-table-container">
 
-            <div class="cart-content">
+                        <table class="cart-table">
 
+                            <thead>
 
-                <!-- TABLEAU DU PANIER -->
+                                <tr>
+                                    <th scope="col">Product</th>
+                                    <th scope="col">Price</th>
+                                    <th scope="col">Quantity</th>
+                                    <th scope="col">Subtotal</th>
+                                    <th scope="col" aria-label="Remove product"></th>
+                                </tr>
 
-                <div class="cart-table-container">
+                            </thead>
 
-                    <table class="cart-table">
+                            <tbody>
 
+                                <!-- Product 1 -->
 
-                        <!-- EN-TETE DU TABLEAU -->
+                                <tr>
 
-                        <thead>
+                                    <td>
 
-                            <tr>
+                                        <div class="cart-product">
 
-                                <th scope="col">Product</th>
+                                            <img src="images/produits/Green Capsicum.jpg"
+                                                alt="Green Capsicum">
 
-                                <th scope="col">Price</th>
+                                            <span>Green Capsicum</span>
 
-                                <th scope="col">Quantity</th>
+                                        </div>
 
-                                <th scope="col">Subtotal</th>
+                                    </td>
 
-                                <th scope="col" aria-label="Remove product"></th>
+                                    <td>$14.00</td>
 
-                            </tr>
+                                    <td>
 
-                        </thead>
+                                        <div class="quantity-selector">
 
-
-                        <!-- CONTENU DU TABLEAU -->
-
-                        <tbody>
-
-
-                            <!-- PRODUIT 1 : GREEN CAPSICUM -->
-
-                            <tr>
-
-                                <td>
-
-                                    <div class="cart-product">
-
-                                        <img src="images/produits/Green Capsicum.jpg"
-                                             alt="Green Capsicum">
-
-                                        <span>Green Capsicum</span>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td>$14.00</td>
-
-
-                                <td>
-
-                                    <div class="quantity-selector">
-
-                                        <button type="button"
+                                            <button type="button"
                                                 class="quantity-minus"
-                                                aria-label="Decrease quantity">
+                                                aria-label="Decrease green capsicum quantity">
 
-                                            <i class="fa-solid fa-minus"></i>
+                                                <i class="fa-solid fa-minus"></i>
 
-                                        </button>
+                                            </button>
 
-                                        <input type="number"
-                                               name="green-quantity"
-                                               value="5"
-                                               min="1"
-                                               aria-label="Green capsicum quantity">
+                                            <input type="number"
+                                                name="green-quantity"
+                                                value="5"
+                                                min="1"
+                                                aria-label="Green capsicum quantity">
+
+                                            <button type="button"
+                                                class="quantity-plus"
+                                                aria-label="Increase green capsicum quantity">
+
+                                                <i class="fa-solid fa-plus"></i>
+
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td class="cart-subtotal">
+                                        $70.00
+                                    </td>
+
+                                    <td>
 
                                         <button type="button"
-                                                class="quantity-plus"
-                                                aria-label="Increase quantity">
-
-                                            <i class="fa-solid fa-plus"></i>
-
-                                        </button>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td class="cart-subtotal">
-
-                                    $70.00
-
-                                </td>
-
-
-                                <td>
-
-                                    <button type="button"
                                             class="remove-product"
                                             aria-label="Remove green capsicum">
 
-                                        <i class="fa-regular fa-circle-xmark"></i>
+                                            <i class="fa-regular fa-circle-xmark"></i>
 
-                                    </button>
+                                        </button>
 
-                                </td>
+                                    </td>
 
-                            </tr>
+                                </tr>
 
+                                <!-- Product 2 -->
 
-                            <!-- PRODUIT 2 : RED CAPSICUM -->
+                                <tr>
 
-                            <tr>
+                                    <td>
 
-                                <td>
+                                        <div class="cart-product">
 
-                                    <div class="cart-product">
+                                            <img src="images/produits/red-capsicum.jpg"
+                                                alt="Red Capsicum">
 
-                                        <img src="images/produits/red-capsicum.jpg"
-                                             alt="Red Capsicum">
+                                            <span>Red Capsicum</span>
 
-                                        <span>Red Capsicum</span>
+                                        </div>
 
-                                    </div>
+                                    </td>
 
-                                </td>
+                                    <td>$14.00</td>
 
+                                    <td>
 
-                                <td>$14.00</td>
+                                        <div class="quantity-selector">
 
-
-                                <td>
-
-                                    <div class="quantity-selector">
-
-                                        <button type="button"
+                                            <button type="button"
                                                 class="quantity-minus"
-                                                aria-label="Decrease quantity">
+                                                aria-label="Decrease red capsicum quantity">
 
-                                            <i class="fa-solid fa-minus"></i>
+                                                <i class="fa-solid fa-minus"></i>
 
-                                        </button>
+                                            </button>
 
-                                        <input type="number"
-                                               name="red-quantity"
-                                               value="5"
-                                               min="1"
-                                               aria-label="Red capsicum quantity">
+                                            <input type="number"
+                                                name="red-quantity"
+                                                value="1"
+                                                min="1"
+                                                aria-label="Red capsicum quantity">
+
+                                            <button type="button"
+                                                class="quantity-plus"
+                                                aria-label="Increase red capsicum quantity">
+
+                                                <i class="fa-solid fa-plus"></i>
+
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                    <td class="cart-subtotal">
+                                        $14.00
+                                    </td>
+
+                                    <td>
 
                                         <button type="button"
-                                                class="quantity-plus"
-                                                aria-label="Increase quantity">
-
-                                            <i class="fa-solid fa-plus"></i>
-
-                                        </button>
-
-                                    </div>
-
-                                </td>
-
-
-                                <td class="cart-subtotal">
-
-                                    $14.00
-
-                                </td>
-
-
-                                <td>
-
-                                    <button type="button"
                                             class="remove-product"
                                             aria-label="Remove red capsicum">
 
-                                        <i class="fa-regular fa-circle-xmark"></i>
+                                            <i class="fa-regular fa-circle-xmark"></i>
 
-                                    </button>
+                                        </button>
 
-                                </td>
+                                    </td>
 
-                            </tr>
+                                </tr>
 
-                        </tbody>
+                            </tbody>
 
-                    </table>
+                        </table>
 
+                        <div class="cart-actions">
 
-                    <!-- BOUTONS SOUS LE TABLEAU -->
+                            <a href="02-boutique.html" class="return-shop">
+                                Return to shop
+                            </a>
 
-                    <div class="cart-actions">
+                            <button type="button" class="update-cart">
+                                Update Cart
+                            </button>
 
-                        <a href="02-boutique.html" class="return-shop">
-
-                            Return to shop
-
-                        </a>
-
-                        <button type="button" class="update-cart">
-
-                            Update Cart
-
-                        </button>
+                        </div>
 
                     </div>
+
+                    <!-- Coupon Code -->
+
+                    <form class="coupon-form">
+
+                        <label for="coupon">
+                            Coupon Code
+                        </label>
+
+                        <div class="coupon-input">
+
+                            <input type="text"
+                                id="coupon"
+                                name="coupon"
+                                placeholder="Enter code"
+                                required>
+
+                            <button type="submit">
+                                Apply Coupon
+                            </button>
+
+                        </div>
+
+                    </form>
 
                 </div>
 
+                <!-- Cart Summary -->
 
-                <!-- =================================
-                         COUPON CODE
-                ================================== -->
+                <aside class="cart-summary">
 
-                <form class="coupon-form">
+                    <h2>Cart Total</h2>
 
-                    <label for="coupon">
+                    <div class="summary-row">
 
-                        Coupon Code
+                        <span>Subtotal:</span>
 
-                    </label>
-
-                    <div class="coupon-input">
-
-                        <input type="text"
-                               id="coupon"
-                               name="coupon"
-                               placeholder="Enter code"
-                               required>
-
-                        <button type="submit">
-
-                            Apply Coupon
-
-                        </button>
+                        <strong>$84.00</strong>
 
                     </div>
 
-                </form>
+                    <div class="summary-row">
+
+                        <span>Shipping:</span>
+
+                        <strong>Free</strong>
+
+                    </div>
+
+                    <div class="summary-row summary-total">
+
+                        <span>Total:</span>
+
+                        <strong>$84.00</strong>
+
+                    </div>
+
+                    <button type="button" class="checkout-button">
+                        Proceed to checkout
+                    </button>
+
+                </aside>
 
             </div>
 
+        </section>
 
-            <!-- =================================
-                     COLONNE DE DROITE
-            ================================== -->
+    </main>
 
-            <aside class="cart-summary">
-
-                <h2>Cart Total</h2>
-
-
-                <!-- SOUS-TOTAL -->
-
-                <div class="summary-row">
-
-                    <span>Subtotal:</span>
-
-                    <strong>$84.00</strong>
-
-                </div>
-
-
-                <!-- LIVRAISON -->
-
-                <div class="summary-row">
-
-                    <span>Shipping:</span>
-
-                    <strong>Free</strong>
-
-                </div>
-
-
-                <!-- TOTAL -->
-
-                <div class="summary-row summary-total">
-
-                    <span>Total:</span>
-
-                    <strong>$84.00</strong>
-
-                </div>
-
-
-                <!-- BOUTON DE PAIEMENT -->
-
-                <button type="button" class="checkout-button">
-
-                    Proceed to checkout
-
-                </button>
-
-            </aside>
-
-        </div>
-
-    </section>
-
-</main>
-    <!-- ========== FOOTER ========== -->
+    <!-- FOOTER -->
 
     <footer class="footer">
 
-        <!-- ========== NEWSLETTER ========== -->
+        <!-- Newsletter -->
 
         <section class="newsletter">
 
             <div class="newsletter-info">
-                <h2>Subcribe our Newsletter</h2>
+
+                <h2>Subscribe to our Newsletter</h2>
 
                 <p>
                     Pellentesque eu nibh eget mauris congue mattis
                     mattis nec tellus. Phasellus imperdiet elit eu magna.
                 </p>
+
             </div>
 
             <form class="newsletter-form">
 
-                <input type="email" name="email" placeholder="Your email address" aria-label="Your email address"
+                <input type="email"
+                    name="email"
+                    placeholder="Your email address"
+                    aria-label="Your email address"
                     required>
 
                 <button type="submit">Subscribe</button>
@@ -462,12 +429,9 @@
 
         </section>
 
-
-        <!-- ========== FOOTER TOP ========== -->
+        <!-- Footer Top -->
 
         <div class="footer-top">
-
-            <!-- COLONNE 1 : ECOBAZAR -->
 
             <div class="footer-about">
 
@@ -483,22 +447,15 @@
 
                 <div class="footer-contact">
 
-                    <a href="tel:+12195550114">
-                        (219) 555-0114
-                    </a>
+                    <a href="tel:+12195550114">(219) 555-0114</a>
 
                     <span>or</span>
 
-                    <a href="mailto:Proxy@gmail.com">
-                        Proxy@gmail.com
-                    </a>
+                    <a href="mailto:Proxy@gmail.com">Proxy@gmail.com</a>
 
                 </div>
 
             </div>
-
-
-            <!-- COLONNE 2 : MY ACCOUNT -->
 
             <div class="footer-column">
 
@@ -507,14 +464,11 @@
                 <ul>
                     <li><a href="#">My Account</a></li>
                     <li><a href="#">Order History</a></li>
-                    <li><a href="cart.html">Shoping Cart</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
                     <li><a href="#">Wishlist</a></li>
                 </ul>
 
             </div>
-
-
-            <!-- COLONNE 3 : HELPS -->
 
             <div class="footer-column">
 
@@ -522,15 +476,12 @@
 
                 <ul>
                     <li><a href="05-contact.html">Contact</a></li>
-                    <li><a href="#">Faqs</a></li>
-                    <li><a href="#">Terms &amp; Condition</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Terms &amp; Conditions</a></li>
                     <li><a href="#">Privacy Policy</a></li>
                 </ul>
 
             </div>
-
-
-            <!-- COLONNE 4 : PROXY -->
 
             <div class="footer-column">
 
@@ -545,9 +496,6 @@
 
             </div>
 
-
-            <!-- COLONNE 5 : CATEGORIES -->
-
             <div class="footer-column">
 
                 <h3>Categories</h3>
@@ -555,27 +503,19 @@
                 <ul>
 
                     <li>
-                        <a href="02-boutique.html">
-                            Fruit &amp; Vegetables
-                        </a>
+                        <a href="02-boutique.html">Fruit &amp; Vegetables</a>
                     </li>
 
                     <li>
-                        <a href="02-boutique.html">
-                            Meat &amp; Fish
-                        </a>
+                        <a href="02-boutique.html">Meat &amp; Fish</a>
                     </li>
 
                     <li>
-                        <a href="02-boutique.html">
-                            Bread &amp; Bakery
-                        </a>
+                        <a href="02-boutique.html">Bread &amp; Bakery</a>
                     </li>
 
                     <li>
-                        <a href="02-boutique.html">
-                            Beauty &amp; Health
-                        </a>
+                        <a href="02-boutique.html">Beauty &amp; Health</a>
                     </li>
 
                 </ul>
@@ -584,8 +524,7 @@
 
         </div>
 
-
-        <!-- ========== FOOTER BOTTOM ========== -->
+        <!-- Footer Bottom -->
 
         <div class="footer-bottom">
 
@@ -610,13 +549,6 @@
         </div>
 
     </footer>
-
-</body>
-
-</html>
-
-
-
 
 </body>
 
