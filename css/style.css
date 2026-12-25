@@ -3419,6 +3419,1156 @@ button {
     height: 400px;
     border: none;
 }
+/* ========================================
+            PAGE DE CONNEXION
+======================================== */
+
+
+/* ========== SECTION PRINCIPALE ========== */
+
+.auth-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(30px, 6vw, 80px) 15px;
+    background-color: var(--white);
+}
+
+
+/* ========== CARTE DE CONNEXION ========== */
+
+.auth-card {
+    width: 100%;
+    max-width: 520px;
+    padding: clamp(20px, 3vw, 32px);
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-medium);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========== TITRE SIGN IN ========== */
+
+.auth-card h1 {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 600;
+    text-align: center;
+    color: var(--black);
+    margin-bottom: 24px;
+}
+
+
+/* ========== FORMULAIRE ========== */
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* ========== CHAMPS DE SAISIE ========== */
+
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    width: 100%;
+    min-width: 0;
+    padding: 14px 16px;
+    font-size: 16px;
+    color: var(--black);
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-small);
+}
+
+
+/* ========== PLACEHOLDER ========== */
+
+.auth-form input::placeholder {
+    color: #999999;
+}
+
+
+/* ========== CHAMP SELECTIONNE ========== */
+
+.auth-form input:focus {
+    outline: 1px solid var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+
+/* ========== MOT DE PASSE ========== */
+
+.password-field {
+    position: relative;
+}
+
+.password-field input[type="password"] {
+    padding-right: 45px;
+}
+
+.password-field i {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--gray-dark);
+    pointer-events: none;
+}
+
+
+/* ========== OPTIONS DE CONNEXION ========== */
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 4px 0;
+}
+
+
+/* ========== REMEMBER ME ========== */
+
+.auth-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #666666;
+    cursor: pointer;
+}
+
+.auth-checkbox input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--primary-color);
+}
+
+
+/* ========== FORGET PASSWORD ========== */
+
+.forgot-password {
+    font-size: 14px;
+    color: #666666;
+    transition: var(--transition-speed);
+}
+
+.forgot-password:hover {
+    color: var(--primary-color);
+}
+
+
+/* ========== BOUTON LOGIN ========== */
+
+.auth-button {
+    width: 100%;
+    padding: 14px 24px;
+    margin-top: 8px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-button);
+    font-size: 16px;
+    font-weight: 600;
+    transition: var(--transition-speed);
+}
+
+.auth-button:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* ========== LIEN REGISTER ========== */
+
+.auth-bottom {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: #666666;
+}
+
+.auth-bottom a {
+    color: var(--black);
+    font-weight: 600;
+    transition: var(--transition-speed);
+}
+
+.auth-bottom a:hover {
+    color: var(--primary-color);
+}
+/* ========================================
+         BREADCRUMB - FIL D'ARIANE
+======================================== */
+
+.breadcrumb {
+    background-image: url("../images/bannieres/discount-79.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.breadcrumb-nav {
+    max-width: 1320px;
+    min-height: 120px;
+    margin: 0 auto;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #999999;
+    font-size: 16px;
+}
+
+.breadcrumb-nav img {
+    width: 24px;
+    height: 24px;
+}
+
+.breadcrumb-nav i {
+    font-size: 12px;
+    color: #999999;
+}
+
+.breadcrumb-nav a {
+    color: #999999;
+}
+
+.breadcrumb-nav .breadcrumb-active {
+    color: var(--primary-color);
+}
+/* ========================================
+             PAGE DE PAIEMENT
+======================================== */
+
+
+/* ========== SECTION PRINCIPALE ========== */
+
+.checkout-section {
+    max-width: var(--container-width);
+    margin: clamp(24px, 3vw, 40px) auto;
+    margin-bottom: var(--section-spacing);
+    padding: 0 15px;
+}
+
+
+/* ========== ORGANISATION DES COLONNES ========== */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: var(--grid-gap);
+    align-items: start;
+}
+
+
+/* ========== INFORMATIONS DE FACTURATION ========== */
+
+.billing-information {
+    min-width: 0;
+}
+
+.billing-information h1,
+.additional-info h2 {
+    font-size: clamp(20px, 2.5vw, 24px);
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 20px;
+}
+
+
+/* ========== LIGNES DU FORMULAIRE ========== */
+
+.checkout-row {
+    display: grid;
+    gap: 16px;
+}
+
+.checkout-row-three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.checkout-row-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+/* ========== CHAMPS DU FORMULAIRE ========== */
+
+.checkout-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+    min-width: 0;
+}
+
+.checkout-field label {
+    font-size: 14px;
+    color: var(--black);
+}
+
+.checkout-field label span {
+    color: var(--gray-text);
+}
+
+
+/* ========== INPUT, SELECT ET TEXTAREA ========== */
+
+.checkout-field input,
+.checkout-field select,
+.checkout-field textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-small);
+    background-color: var(--white);
+    color: var(--black);
+    font-size: 14px;
+}
+
+.checkout-field input::placeholder,
+.checkout-field textarea::placeholder {
+    color: #999999;
+}
+
+.checkout-field select:invalid {
+    color: #999999;
+}
+
+.checkout-field select option {
+    color: var(--black);
+}
+
+
+/* ========== CHAMPS SELECTIONNES ========== */
+
+.checkout-field input:focus,
+.checkout-field select:focus,
+.checkout-field textarea:focus {
+    outline: 1px solid var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+
+/* ========== AUTRE ADRESSE DE LIVRAISON ========== */
+
+.shipping-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4d4d4d;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.shipping-checkbox input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--primary-color);
+}
+
+
+/* ========== INFORMATIONS SUPPLEMENTAIRES ========== */
+
+.additional-info {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border-color);
+}
+
+.checkout-field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* ========================================
+           RECAPITULATIF DE COMMANDE
+======================================== */
+
+.order-summary {
+    min-width: 0;
+    padding: clamp(16px, 2vw, 24px);
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-medium);
+}
+
+.order-summary h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 16px;
+}
+
+
+/* ========== PRODUITS COMMANDES ========== */
+
+.order-products {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.order-product {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.order-product img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.order-product span {
+    flex: 1;
+    min-width: 0;
+    font-size: 14px;
+    color: var(--black);
+    overflow-wrap: anywhere;
+}
+
+.order-product strong {
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+
+/* ========== RECAPITULATIF DES PRIX ========== */
+
+.order-prices {
+    margin-top: 12px;
+}
+
+.order-price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.order-price-row span {
+    color: #4d4d4d;
+    font-size: 14px;
+}
+
+.order-price-row strong {
+    color: var(--black);
+    font-weight: 500;
+}
+
+.order-total {
+    border-bottom: none;
+}
+
+.order-total span {
+    font-size: 16px;
+}
+
+.order-total strong {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/* ========== METHODES DE PAIEMENT ========== */
+
+.payment-method {
+    min-width: 0;
+    border: none;
+    padding: 0;
+    margin: 16px 0 24px;
+}
+
+.payment-method legend {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--black);
+    margin-bottom: 12px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #4d4d4d;
+    cursor: pointer;
+}
+
+.payment-option input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: var(--primary-color);
+}
+
+
+/* ========== BOUTON PLACE ORDER ========== */
+
+.place-order {
+    width: 100%;
+    padding: 16px 24px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-button);
+    font-size: 16px;
+    font-weight: 600;
+    transition: var(--transition-speed);
+}
+
+.place-order:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* ========================================
+          RESPONSIVE PAGE PAIEMENT
+======================================== */
+
+
+/* TABLETTES */
+
+@media screen and (max-width: 992px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary {
+        width: 100%;
+    }
+}
+
+
+/* TELEPHONES */
+
+@media screen and (max-width: 768px) {
+
+    .checkout-row-three {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .checkout-section {
+        margin-top: 24px;
+    }
+}
+
+
+/* PETITS TELEPHONES */
+
+@media screen and (max-width: 480px) {
+
+    .checkout-row-three,
+    .checkout-row-two {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-row {
+        gap: 0;
+    }
+
+    .order-product img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .order-product span,
+    .order-product strong {
+        font-size: 13px;
+    }
+
+    .place-order {
+        font-size: 14px;
+    }
+}
+/* ========== WISHLIST PAGE ========== */
+
+.wishlist-section {
+    padding: 40px 15px 60px;
+}
+
+.wishlist-section h1 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 30px;
+}
+
+/* Wishlist content */
+
+.wishlist-content {
+    background-color: #ffffff;
+    border: 1px solid #e6e6e6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Wishlist table */
+
+.wishlist-table-container {
+    overflow-x: auto;
+}
+
+.wishlist-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.wishlist-table thead {
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.wishlist-table th {
+    padding: 16px 24px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #808080;
+}
+
+.wishlist-table td {
+    padding: 12px 24px;
+    border-bottom: 1px solid #e6e6e6;
+    vertical-align: middle;
+    font-size: 16px;
+    color: #1a1a1a;
+}
+
+/* Product */
+
+.wishlist-product {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.wishlist-product img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.wishlist-product span {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Product price */
+
+.wishlist-price {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.wishlist-price strong {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.wishlist-price del {
+    color: #999999;
+    font-size: 14px;
+}
+
+/* Stock status */
+
+.stock-available {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #e5f8e5;
+    color: #2c742f;
+    border-radius: 4px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.stock-unavailable {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #ffe5e5;
+    color: #ea4b48;
+    border-radius: 4px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Wishlist actions */
+
+.wishlist-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.wishlist-cart-button {
+    display: inline-block;
+    background-color: #00b207;
+    color: #ffffff;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.wishlist-cart-button:hover {
+    background-color: #2c742f;
+    color: #ffffff;
+}
+
+.wishlist-cart-button:disabled {
+    background-color: #f2f2f2;
+    color: #b3b3b3;
+    cursor: not-allowed;
+}
+
+/* Remove product */
+
+.wishlist-remove {
+    background: none;
+    border: none;
+    color: #b3b3b3;
+    font-size: 22px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.wishlist-remove:hover {
+    color: #ea4b48;
+}
+
+/* Share */
+
+.wishlist-share {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 24px;
+}
+
+.wishlist-share span {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.wishlist-socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wishlist-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #666666;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.wishlist-socials a:hover {
+    background-color: #00b207;
+    color: #ffffff;
+}
+
+/* ========== RESPONSIVE WISHLIST ========== */
+
+@media (max-width: 992px) {
+
+    .wishlist-section h1 {
+        font-size: 32px;
+    }
+
+    .wishlist-table td,
+    .wishlist-table th {
+        padding: 12px 15px;
+    }
+
+    .wishlist-product img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .wishlist-cart-button {
+        padding: 12px 20px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .wishlist-section {
+        padding: 25px 10px 40px;
+    }
+
+    .wishlist-section h1 {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .wishlist-product img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .wishlist-share {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .wishlist-socials a {
+        width: 35px;
+        height: 35px;
+    }
+
+}
+/* ========== ABOUT PAGE ========== */
+
+.about-intro,
+.about-benefits,
+.about-delivery,
+.about-team {
+    padding: 70px 15px;
+}
+
+/* About layout */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 50px;
+}
+
+.about-text h1,
+.about-text h2 {
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 600;
+    line-height: 1.2;
+    color: #1a1a1a;
+    margin-bottom: 24px;
+}
+
+.about-text > p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* About benefits */
+
+.about-benefits {
+    background-color: #f7f8f7;
+}
+
+.about-benefits .about-text h2 {
+    color: #002603;
+}
+
+.about-services {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+    margin-top: 30px;
+}
+
+.about-service {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.about-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    background-color: #e5f8e5;
+    color: #00b207;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.about-service-icon img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.about-service h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.about-service p {
+    font-size: 13px;
+    color: #808080;
+    line-height: 1.5;
+}
+
+/* Delivery */
+
+.about-delivery {
+    padding-bottom: 0;
+}
+
+.about-delivery-list {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.about-delivery-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #666666;
+    margin-bottom: 14px;
+}
+
+.about-delivery-list i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    background-color: #e5f8e5;
+    color: #2c742f;
+    font-size: 11px;
+    border-radius: 50%;
+}
+
+.about-shop-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px 35px;
+    background-color: #00b207;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.about-shop-button:hover {
+    background-color: #2c742f;
+    color: #ffffff;
+}
+
+/* Our team */
+
+.about-team {
+    background: linear-gradient(#f2f2f2, #ffffff);
+}
+
+.about-section-title {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.about-section-title h2 {
+    color: #1a1a1a;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.about-section-title p {
+    font-size: 15px;
+    color: #666666;
+    line-height: 1.7;
+}
+
+.about-team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-team-card {
+    background-color: #ffffff;
+    border: 1px solid #e6e6e6;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+}
+
+.about-team-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+.about-team-card img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.about-team-info {
+    padding: 20px;
+}
+
+.about-team-info h3 {
+    color: #1a1a1a;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.about-team-info p {
+    color: #808080;
+    font-size: 14px;
+}
+
+/* ========== RESPONSIVE ABOUT PAGE ========== */
+
+@media (max-width: 1200px) {
+
+    .about-layout {
+        gap: 30px;
+    }
+
+    .about-services {
+        grid-template-columns: 1fr;
+    }
+
+    .about-team-card img {
+        height: 230px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .about-intro,
+    .about-benefits,
+    .about-delivery,
+    .about-team {
+        padding: 45px 15px;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-section-title h2 {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .about-intro,
+    .about-benefits,
+    .about-delivery,
+    .about-team {
+        padding: 30px 10px;
+    }
+
+    .about-layout {
+        gap: 25px;
+    }
+
+    .about-text > p {
+        font-size: 14px;
+    }
+
+    .about-services {
+        grid-template-columns: 1fr;
+    }
+
+    .about-team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-team-card img {
+        height: 300px;
+    }
+
+    .about-section-title h2 {
+        font-size: 26px;
+    }
+
+}
+/* ========================================
+         RESPONSIVE PAGE CONNEXION
+======================================== */
+
+@media screen and (max-width: 480px) {
+
+    .auth-options {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .auth-checkbox,
+    .forgot-password,
+    .auth-bottom {
+        font-size: 13px;
+    }
+
+    .auth-button {
+        font-size: 14px;
+    }
+}
 
 /* ========================================
    RESPONSIVE DESIGN
@@ -4373,5 +5523,47 @@ button {
         font-size: 12px;
     }
 }
+/* ========================================
+   VARIABLES CSS
+======================================== */
 
+:root {
+    /* Couleurs principales */
+
+    --primary-color: #00b207;
+    --primary-dark: #2c742f;
+    --white: #ffffff;
+    --black: #1a1a1a;
+
+    /* Couleurs secondaires */
+
+    --gray-dark: #333333;
+    --gray-text: #808080;
+    --gray-light: #f2f2f2;
+    --border-color: #e6e6e6;
+    --danger-color: #ea4b48;
+    --star-color: #ff8a00;
+
+    /* Dimensions */
+
+    --container-width: 1320px;
+    --radius-small: 6px;
+    --radius-medium: 8px;
+    --radius-button: 30px;
+
+    /* Espacements fluides */
+
+    --section-spacing: clamp(30px, 5vw, 60px);
+    --grid-gap: clamp(12px, 2vw, 24px);
+
+    /* Typographie fluide */
+
+    --title-large: clamp(28px, 4vw, 48px);
+    --title-section: clamp(24px, 3vw, 32px);
+    --title-medium: clamp(20px, 2.5vw, 28px);
+
+    /* Animation */
+
+    --transition-speed: 0.3s;
+}
 

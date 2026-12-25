@@ -1,0 +1,857 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ecobazar - Checkout</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="inner-page">
+
+    <!-- ========================================
+                    HEADER
+    ========================================= -->
+
+    <header class="header">
+
+        <!-- HEADER TOP -->
+
+        <div class="header-top">
+
+            <div class="location">
+
+                <img src="images/icones/location.svg" alt="">
+
+                <p>
+                    Store Location: Lincoln - 344, Illinois, Chicago, USA
+                </p>
+
+            </div>
+
+            <div class="header-options">
+
+                <select name="language" aria-label="Language">
+
+                    <option value="en">Eng</option>
+                    <option value="fr">Fr</option>
+
+                </select>
+
+                <select name="currency" aria-label="Currency">
+
+                    <option value="usd">USD</option>
+                    <option value="eur">EUR</option>
+
+                </select>
+
+                <div class="account">
+
+                    <a href="06-connexion.html">Sign In</a>
+
+                    <span>/</span>
+
+                    <a href="07-inscription.html">Sign Up</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEADER MIDDLE -->
+
+        <div class="header-middle">
+
+            <div class="logo">
+
+                <a href="index.html">
+
+                    <img src="images/logos/logo-shopery.jpg"
+                         alt="Ecobazar">
+
+                </a>
+
+            </div>
+
+            <form class="search-form">
+
+                <img src="images/icones/Search.svg" alt="">
+
+                <input type="search"
+                       name="search"
+                       placeholder="Search"
+                       aria-label="Search">
+
+                <button type="submit">Search</button>
+
+            </form>
+
+            <div class="header-actions">
+
+                <a href="09-favoris.html">
+
+                    <img src="images/icones/Heart.svg"
+                         alt="Favorites">
+
+                </a>
+
+                <a href="cart.html" class="shopping-cart">
+
+                    <img src="images/icones/shopping-bag.svg"
+                         alt="Cart">
+
+                    <div class="cart-info">
+
+                        <p>Shopping cart:</p>
+
+                        <strong>$57.00</strong>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEADER BOTTOM -->
+
+        <div class="header-bottom">
+
+            <div class="container">
+
+                <nav class="navigation">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="02-boutique.html">Shop</a>
+
+                    <a href="#">Pages</a>
+
+                    <a href="11-blog.html">Blog</a>
+
+                    <a href="10-about.html">About Us</a>
+
+                    <a href="05-contact.html">Contact Us</a>
+
+                </nav>
+
+                <div class="telephone">
+
+                    <img src="images/icones/phone.svg" alt="">
+
+                    <a href="tel:+12195550114">
+                        (219) 555-0114
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+                    MAIN
+    ========================================= -->
+
+    <main>
+
+        <!-- BREADCRUMB -->
+
+        <section class="breadcrumb">
+
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+
+                <a href="index.html">
+
+                    <img src="images/icones/home.svg" alt="Home">
+
+                </a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <a href="cart.html">Shopping Cart</a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <span class="breadcrumb-active"
+                      aria-current="page">
+
+                    Checkout
+
+                </span>
+
+            </nav>
+
+        </section>
+
+
+        <!-- ========================================
+                  SECTION PAIEMENT
+        ========================================= -->
+
+        <section class="checkout-section">
+
+            <form class="checkout-layout" method="post">
+
+
+                <!-- =================================
+                     COLONNE GAUCHE : FACTURATION
+                ================================== -->
+
+                <div class="billing-information">
+
+                    <h1>Billing Information</h1>
+
+
+                    <!-- PRENOM, NOM ET ENTREPRISE -->
+
+                    <div class="checkout-row checkout-row-three">
+
+                        <div class="checkout-field">
+
+                            <label for="first-name">
+                                First name
+                            </label>
+
+                            <input type="text"
+                                   id="first-name"
+                                   name="first-name"
+                                   placeholder="Your first name"
+                                   autocomplete="given-name"
+                                   required>
+
+                        </div>
+
+                        <div class="checkout-field">
+
+                            <label for="last-name">
+                                Last name
+                            </label>
+
+                            <input type="text"
+                                   id="last-name"
+                                   name="last-name"
+                                   placeholder="Your last name"
+                                   autocomplete="family-name"
+                                   required>
+
+                        </div>
+
+                        <div class="checkout-field">
+
+                            <label for="company">
+
+                                Company Name
+                                <span>(optional)</span>
+
+                            </label>
+
+                            <input type="text"
+                                   id="company"
+                                   name="company"
+                                   placeholder="Company name"
+                                   autocomplete="organization">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ADRESSE -->
+
+                    <div class="checkout-field">
+
+                        <label for="street-address">
+                            Street Address
+                        </label>
+
+                        <input type="text"
+                               id="street-address"
+                               name="street-address"
+                               placeholder="Street address"
+                               autocomplete="street-address"
+                               required>
+
+                    </div>
+
+
+                    <!-- PAYS, REGION ET CODE POSTAL -->
+
+                    <div class="checkout-row checkout-row-three">
+
+                        <div class="checkout-field">
+
+                            <label for="country">
+                                Country / Region
+                            </label>
+
+                            <select id="country"
+                                    name="country"
+                                    autocomplete="country-name"
+                                    required>
+
+                                <option value="" disabled selected>
+                                    Select
+                                </option>
+
+                                <option value="United States">
+                                    United States
+                                </option>
+
+                                <option value="Benin">
+                                    Benin
+                                </option>
+
+                                <option value="France">
+                                    France
+                                </option>
+
+                                <option value="Canada">
+                                    Canada
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="checkout-field">
+
+                            <label for="state">States</label>
+
+                            <select id="state"
+                                    name="state"
+                                    required>
+
+                                <option value="" disabled selected>
+                                    Select
+                                </option>
+
+                                <option value="Illinois">
+                                    Illinois
+                                </option>
+
+                                <option value="Littoral">
+                                    Littoral
+                                </option>
+
+                                <option value="Atlantique">
+                                    Atlantique
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="checkout-field">
+
+                            <label for="zip-code">
+                                Zip Code
+                            </label>
+
+                            <input type="text"
+                                   id="zip-code"
+                                   name="zip-code"
+                                   placeholder="Zip Code"
+                                   autocomplete="postal-code">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL ET TELEPHONE -->
+
+                    <div class="checkout-row checkout-row-two">
+
+                        <div class="checkout-field">
+
+                            <label for="billing-email">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                   id="billing-email"
+                                   name="email"
+                                   placeholder="Email Address"
+                                   autocomplete="email"
+                                   required>
+
+                        </div>
+
+                        <div class="checkout-field">
+
+                            <label for="billing-phone">
+                                Phone
+                            </label>
+
+                            <input type="tel"
+                                   id="billing-phone"
+                                   name="phone"
+                                   placeholder="Phone number"
+                                   autocomplete="tel"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- AUTRE ADRESSE DE LIVRAISON -->
+
+                    <label class="shipping-checkbox">
+
+                        <input type="checkbox"
+                               name="different-address">
+
+                        Ship to a different address
+
+                    </label>
+
+
+                    <!-- INFORMATIONS SUPPLEMENTAIRES -->
+
+                    <div class="additional-info">
+
+                        <h2>Additional Info</h2>
+
+                        <div class="checkout-field">
+
+                            <label for="order-notes">
+
+                                Order Notes
+                                <span>(Optional)</span>
+
+                            </label>
+
+                            <textarea id="order-notes"
+                                      name="order-notes"
+                                      rows="4"
+                                      placeholder="Notes about your order, e.g. special notes for delivery"></textarea>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================
+                     COLONNE DROITE : COMMANDE
+                ================================== -->
+
+                <aside class="order-summary">
+
+                    <h2>Order Summary</h2>
+
+
+                    <!-- PRODUITS COMMANDES -->
+
+                    <div class="order-products">
+
+                        <!-- PRODUIT 1 -->
+
+                        <div class="order-product">
+
+                            <img src="images/produits/Green Capsicum.jpg"
+                                 alt="Green Capsicum">
+
+                            <span>Green Capsicum x5</span>
+
+                            <strong>$70.00</strong>
+
+                        </div>
+
+
+                        <!-- PRODUIT 2 -->
+
+                        <div class="order-product">
+
+                            <img src="images/produits/red-capsicum.jpg"
+                                 alt="Red Capsicum">
+
+                            <span>Red Capsicum x1</span>
+
+                            <strong>$14.00</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RECAPITULATIF DES PRIX -->
+
+                    <div class="order-prices">
+
+                        <div class="order-price-row">
+
+                            <span>Subtotal:</span>
+
+                            <strong>$84.00</strong>
+
+                        </div>
+
+                        <div class="order-price-row">
+
+                            <span>Shipping:</span>
+
+                            <strong>Free</strong>
+
+                        </div>
+
+                        <div class="order-price-row order-total">
+
+                            <span>Total:</span>
+
+                            <strong>$84.00</strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- METHODES DE PAIEMENT -->
+
+                    <fieldset class="payment-method">
+
+                        <legend>Payment Method</legend>
+
+                        <label class="payment-option">
+
+                            <input type="radio"
+                                   name="payment"
+                                   value="cash"
+                                   checked>
+
+                            Cash on Delivery
+
+                        </label>
+
+                        <label class="payment-option">
+
+                            <input type="radio"
+                                   name="payment"
+                                   value="paypal">
+
+                            Paypal
+
+                        </label>
+
+                        <label class="payment-option">
+
+                            <input type="radio"
+                                   name="payment"
+                                   value="amazon-pay">
+
+                            Amazon Pay
+
+                        </label>
+
+                    </fieldset>
+
+
+                    <!-- BOUTON DE COMMANDE -->
+
+                    <button type="button"
+                            class="place-order">
+
+                        Place Order
+
+                    </button>
+
+                </aside>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+                    FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+
+        <!-- NEWSLETTER -->
+
+        <section class="newsletter">
+
+            <div class="newsletter-info">
+
+                <h2>Subscribe our Newsletter</h2>
+
+                <p>
+
+                    Pellentesque eu nibh eget mauris congue mattis
+                    mattis nec tellus. Phasellus imperdiet elit eu magna.
+
+                </p>
+
+            </div>
+
+            <form class="newsletter-form">
+
+                <input type="email"
+                       name="email"
+                       placeholder="Your email address"
+                       aria-label="Your email address"
+                       required>
+
+                <button type="submit">Subscribe</button>
+
+            </form>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="#" aria-label="Twitter">
+
+                    <i class="fa-brands fa-twitter"></i>
+
+                </a>
+
+                <a href="#" aria-label="Pinterest">
+
+                    <i class="fa-brands fa-pinterest-p"></i>
+
+                </a>
+
+                <a href="#" aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER TOP -->
+
+        <div class="footer-top">
+
+            <!-- COLONNE 1 -->
+
+            <div class="footer-about">
+
+                <a href="index.html">
+
+                    <img src="images/logos/logo-shopery.jpg"
+                         alt="Ecobazar">
+
+                </a>
+
+                <p>
+
+                    Morbi cursus porttitor enim lobortis molestie.
+                    Duis gravida turpis dui, eget bibendum magna
+                    congue nec.
+
+                </p>
+
+                <div class="footer-contact">
+
+                    <a href="tel:+12195550114">
+                        (219) 555-0114
+                    </a>
+
+                    <span>or</span>
+
+                    <a href="mailto:Proxy@gmail.com">
+                        Proxy@gmail.com
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLONNE 2 -->
+
+            <div class="footer-column">
+
+                <h3>My Account</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="06-connexion.html">My Account</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Order History</a>
+                    </li>
+
+                    <li>
+                        <a href="cart.html">Shopping Cart</a>
+                    </li>
+
+                    <li>
+                        <a href="09-favoris.html">Wishlist</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 3 -->
+
+            <div class="footer-column">
+
+                <h3>Helps</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="05-contact.html">Contact</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Faqs</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Terms &amp; Condition</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Privacy Policy</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 4 -->
+
+            <div class="footer-column">
+
+                <h3>Proxy</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="10-about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">Shop</a>
+                    </li>
+
+                    <li>
+                        <a href="03-produit.html">Product</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Track Order</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 5 -->
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Fruit &amp; Vegetables
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Meat &amp; Fish
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Bread &amp; Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Beauty &amp; Health
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                Ecobazar eCommerce &copy; 2021.
+                All Rights Reserved
+            </p>
+
+            <div class="payment-methods">
+
+                <img src="images/logos/apple-pay.svg"
+                     alt="Apple Pay">
+
+                <img src="images/logos/visa.svg"
+                     alt="Visa">
+
+                <img src="images/logos/discover.svg"
+                     alt="Discover">
+
+                <img src="images/logos/mastercard.svg"
+                     alt="Mastercard">
+
+                <img src="images/logos/payment-secure.svg"
+                     alt="Secure Payment">
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

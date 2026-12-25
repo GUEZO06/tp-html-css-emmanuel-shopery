@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ecobazar - Sign In</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="inner-page">
+
+    <!-- ========================================
+                    HEADER
+    ========================================= -->
+
+    <header class="header">
+
+        <!-- HEADER TOP -->
+
+        <div class="header-top">
+
+            <div class="location">
+
+                <img src="images/icones/location.svg" alt="">
+
+                <p>
+                    Store Location: Lincoln - 344, Illinois, Chicago, USA
+                </p>
+
+            </div>
+
+            <div class="header-options">
+
+                <select name="language" aria-label="Language">
+
+                    <option value="en">Eng</option>
+                    <option value="fr">Fr</option>
+
+                </select>
+
+                <select name="currency" aria-label="Currency">
+
+                    <option value="usd">USD</option>
+                    <option value="eur">EUR</option>
+
+                </select>
+
+                <div class="account">
+
+                    <a href="06-connexion.html">Sign In</a>
+
+                    <span>/</span>
+
+                    <a href="07-inscription.html">Sign Up</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEADER MIDDLE -->
+
+        <div class="header-middle">
+
+            <div class="logo">
+
+                <a href="index.html">
+
+                    <img src="images/logos/logo-shopery.jpg"
+                         alt="Ecobazar">
+
+                </a>
+
+            </div>
+
+
+            <!-- BARRE DE RECHERCHE -->
+
+            <form class="search-form">
+
+                <img src="images/icones/Search.svg" alt="">
+
+                <input type="search"
+                       name="search"
+                       placeholder="Search"
+                       aria-label="Search">
+
+                <button type="submit">
+                    Search
+                </button>
+
+            </form>
+
+
+            <!-- FAVORIS ET PANIER -->
+
+            <div class="header-actions">
+
+                <a href="#">
+
+                    <img src="images/icones/Heart.svg"
+                         alt="Favorites">
+
+                </a>
+
+                <a href="cart.html" class="shopping-cart">
+
+                    <img src="images/icones/shopping-bag.svg"
+                         alt="Cart">
+
+                    <div class="cart-info">
+
+                        <p>Shopping cart:</p>
+
+                        <strong>$57.00</strong>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEADER BOTTOM -->
+
+        <div class="header-bottom">
+
+            <div class="container">
+
+                <nav class="navigation">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="02-boutique.html">Shop</a>
+
+                    <a href="#">Pages</a>
+
+                    <a href="#">Blog</a>
+
+                    <a href="#">About Us</a>
+
+                    <a href="05-contact.html">Contact Us</a>
+
+                </nav>
+
+                <div class="telephone">
+
+                    <img src="images/icones/phone.svg" alt="">
+
+                    <a href="tel:+12195550114">
+                        (219) 555-0114
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+                    MAIN
+    ========================================= -->
+
+    <main>
+
+        <!-- BREADCRUMB -->
+
+        <section class="breadcrumb">
+
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+
+                <a href="index.html">
+
+                    <img src="images/icones/home.svg"
+                         alt="Home">
+
+                </a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <a href="06-connexion.html">
+                    Account
+                </a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <span class="breadcrumb-active"
+                      aria-current="page">
+
+                    Login
+
+                </span>
+
+            </nav>
+
+        </section>
+
+
+        <!-- ========================================
+                 FORMULAIRE DE CONNEXION
+        ========================================= -->
+
+        <section class="auth-section">
+
+            <div class="auth-card">
+
+                <h1>Sign In</h1>
+
+                <form class="auth-form" method="post">
+
+
+                    <!-- ADRESSE EMAIL -->
+
+                    <input type="email"
+                           name="email"
+                           placeholder="Email"
+                           aria-label="Email"
+                           autocomplete="email"
+                           required>
+
+
+                    <!-- MOT DE PASSE -->
+
+                    <div class="password-field">
+
+                        <input type="password"
+                               name="password"
+                               placeholder="Password"
+                               aria-label="Password"
+                               autocomplete="current-password"
+                               required>
+
+                        <i class="fa-regular fa-eye"
+                           aria-hidden="true"></i>
+
+                    </div>
+
+
+                    <!-- REMEMBER ME ET FORGET PASSWORD -->
+
+                    <div class="auth-options">
+
+                        <label class="auth-checkbox">
+
+                            <input type="checkbox"
+                                   name="remember">
+
+                            Remember me
+
+                        </label>
+
+                        <a href="#" class="forgot-password">
+
+                            Forget Password
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- BOUTON DE CONNEXION -->
+
+                    <button type="button" class="auth-button">
+
+                        Login
+
+                    </button>
+
+                </form>
+
+
+                <!-- LIEN VERS LA PAGE INSCRIPTION -->
+
+                <p class="auth-bottom">
+
+                    Don't have account?
+
+                    <a href="07-inscription.html">
+
+                        Register
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+                    FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+
+        <!-- NEWSLETTER -->
+
+        <section class="newsletter">
+
+            <div class="newsletter-info">
+
+                <h2>Subscribe our Newsletter</h2>
+
+                <p>
+
+                    Pellentesque eu nibh eget mauris congue mattis
+                    mattis nec tellus. Phasellus imperdiet elit eu magna.
+
+                </p>
+
+            </div>
+
+            <form class="newsletter-form">
+
+                <input type="email"
+                       name="email"
+                       placeholder="Your email address"
+                       aria-label="Your email address"
+                       required>
+
+                <button type="submit">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+
+            <!-- RESEAUX SOCIAUX -->
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="#" aria-label="Twitter">
+
+                    <i class="fa-brands fa-twitter"></i>
+
+                </a>
+
+                <a href="#" aria-label="Pinterest">
+
+                    <i class="fa-brands fa-pinterest-p"></i>
+
+                </a>
+
+                <a href="#" aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER TOP -->
+
+        <div class="footer-top">
+
+
+            <!-- COLONNE 1 : ECOBAZAR -->
+
+            <div class="footer-about">
+
+                <a href="index.html">
+
+                    <img src="images/logos/logo-shopery.jpg"
+                         alt="Ecobazar">
+
+                </a>
+
+                <p>
+
+                    Morbi cursus porttitor enim lobortis molestie.
+                    Duis gravida turpis dui, eget bibendum magna
+                    congue nec.
+
+                </p>
+
+                <div class="footer-contact">
+
+                    <a href="tel:+12195550114">
+
+                        (219) 555-0114
+
+                    </a>
+
+                    <span>or</span>
+
+                    <a href="mailto:Proxy@gmail.com">
+
+                        Proxy@gmail.com
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLONNE 2 : MY ACCOUNT -->
+
+            <div class="footer-column">
+
+                <h3>My Account</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="06-connexion.html">My Account</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Order History</a>
+                    </li>
+
+                    <li>
+                        <a href="cart.html">Shopping Cart</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Wishlist</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 3 : HELPS -->
+
+            <div class="footer-column">
+
+                <h3>Helps</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="05-contact.html">Contact</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Faqs</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Terms &amp; Condition</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Privacy Policy</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 4 : PROXY -->
+
+            <div class="footer-column">
+
+                <h3>Proxy</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="#">About</a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">Shop</a>
+                    </li>
+
+                    <li>
+                        <a href="03-produit.html">Product</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Track Order</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLONNE 5 : CATEGORIES -->
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <ul>
+
+                    <li>
+
+                        <a href="02-boutique.html">
+                            Fruit &amp; Vegetables
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="02-boutique.html">
+                            Meat &amp; Fish
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="02-boutique.html">
+                            Bread &amp; Bakery
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="02-boutique.html">
+                            Beauty &amp; Health
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+
+                Ecobazar eCommerce &copy; 2021.
+                All Rights Reserved
+
+            </p>
+
+            <div class="payment-methods">
+
+                <img src="images/logos/apple-pay.svg"
+                     alt="Apple Pay">
+
+                <img src="images/logos/visa.svg"
+                     alt="Visa">
+
+                <img src="images/logos/discover.svg"
+                     alt="Discover">
+
+                <img src="images/logos/mastercard.svg"
+                     alt="Mastercard">
+
+                <img src="images/logos/payment-secure.svg"
+                     alt="Secure Payment">
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
