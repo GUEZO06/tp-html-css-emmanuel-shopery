@@ -3224,4 +3224,1154 @@ button {
     background-color: #2c742f;
 }
 
+/* ========================================
+   PAGE CONTACT
+======================================== */
+
+/* ========== ORGANISATION GENERALE ========== */
+
+.contact-section {
+    max-width: 1320px;
+    margin: 40px auto 60px;
+    padding: 0 15px;
+
+    display: grid;
+    grid-template-columns: 312px minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+
+
+/* ========== COORDONNEES DE CONTACT ========== */
+
+.contact-info {
+    background-color: #ffffff;
+
+    border-radius: 8px;
+    padding: 0 24px;
+
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    padding: 28px 10px;
+
+    text-align: center;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-item i {
+    font-size: 42px;
+    color: #00b207;
+    margin-bottom: 12px;
+}
+
+.contact-item p,
+.contact-item a {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #00b207;
+}
+
+
+/* ========== CONTENEUR DU FORMULAIRE ========== */
+
+.contact-form-container {
+    background-color: #ffffff;
+
+    border-radius: 8px;
+    padding: 44px 50px 50px;
+
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form-container h1 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #1a1a1a;
+
+    margin-bottom: 12px;
+}
+
+.contact-description {
+    max-width: 500px;
+
+    font-size: 14px;
+    color: #808080;
+    line-height: 1.7;
+
+    margin-bottom: 24px;
+}
+
+
+/* ========== FORMULAIRE DE CONTACT ========== */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+/* NOM ET EMAIL */
+
+.contact-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+
+/* CHAMPS DU FORMULAIRE */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    min-width: 0;
+
+    padding: 14px 16px;
+
+    background-color: #ffffff;
+    color: #1a1a1a;
+
+    border: 1px solid #e6e6e6;
+    border-radius: 6px;
+
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+/* TEXTE INDICATIF */
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #999999;
+}
+
+
+/* CHAMP SELECTIONNE */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 1px solid #00b207;
+    border-color: #00b207;
+}
+
+
+/* ZONE DE MESSAGE */
+
+.contact-form textarea {
+    min-height: 100px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+
+/* ========== BOUTON SEND MESSAGE ========== */
+
+.send-message {
+    align-self: flex-start;
+
+    background-color: #00b207;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 16px 40px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.send-message:hover {
+    background-color: #2c742f;
+}
+
+
+/* ========== CARTE GOOGLE MAPS ========== */
+
+.contact-map {
+    width: 100%;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: none;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+
+/* ========================================
+   PETITS ORDINATEURS ET GRANDES TABLETTES
+======================================== */
+
+@media screen and (max-width: 1200px) {
+
+    /* HEADER */
+
+    .header-middle {
+        gap: 20px;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+
+    /* ACCUEIL */
+
+    .hero-left {
+        padding: 30px;
+    }
+
+    .hero-left h1 {
+        font-size: 40px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .hot-deals-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .promotions {
+        gap: 16px;
+    }
+
+    .promo-card {
+        min-height: 450px;
+    }
+
+    /* BOUTIQUE */
+
+    .shop-section {
+        grid-template-columns: 240px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .shop-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    /* DETAIL PRODUIT */
+
+    .product-heading h1 {
+        font-size: 30px;
+    }
+
+    .product-main-image img {
+        height: 420px;
+    }
+
+    .thumbnail {
+        width: 65px;
+        height: 65px;
+    }
+
+    .product-purchase {
+        flex-wrap: wrap;
+    }
+
+    /* PANIER */
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-summary {
+        width: 100%;
+        max-width: 500px;
+        justify-self: end;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        grid-template-columns: 280px minmax(0, 1fr);
+    }
+
+    .contact-form-container {
+        padding: 32px;
+    }
+
+    /* FOOTER */
+
+    .footer-top {
+        gap: 20px;
+    }
+
+    .newsletter {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ========================================
+   TABLETTES
+======================================== */
+
+@media screen and (max-width: 992px) {
+
+    /* HEADER */
+
+    .header-top {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .header-middle {
+        flex-wrap: wrap;
+    }
+
+    .search-form {
+        order: 3;
+        max-width: none;
+        flex-basis: 100%;
+    }
+
+    .header-bottom .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    /* ACCUEIL */
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-left {
+        min-height: 420px;
+    }
+
+    .hero-right {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+    }
+
+    .banner-summer,
+    .banner-deal {
+        min-height: 220px;
+    }
+
+    .services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .promotions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hot-deals-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .summer-sale {
+        padding: 30px;
+    }
+
+    .summer-sale-content h2 {
+        font-size: 40px;
+    }
+
+    .news-grid,
+    .testimonials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .partners-list,
+    .instagram-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    /* BOUTIQUE */
+
+    .shop-section {
+        grid-template-columns: 210px minmax(0, 1fr);
+    }
+
+    .shop-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shop-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .shop-products-grid .product-card > img,
+    .shop-products-grid .product-card > a > img {
+        height: 200px;
+    }
+
+    .sale-product-card {
+        flex-wrap: wrap;
+    }
+
+    /* DETAIL PRODUIT */
+
+    .product-detail-section {
+        grid-template-columns: 1fr;
+    }
+
+    .product-main-image img {
+        height: 450px;
+    }
+
+    .description-content {
+        grid-template-columns: 1fr;
+    }
+
+    .related-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        grid-template-columns: 240px minmax(0, 1fr);
+    }
+
+    .contact-form-container {
+        padding: 24px;
+    }
+
+    /* FOOTER */
+
+    .newsletter-info {
+        max-width: none;
+        width: 100%;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+
+/* ========================================
+   TELEPHONES ET PETITES TABLETTES
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+
+    .header-top {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .header-options {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .header-middle {
+        padding: 16px 15px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .header-actions img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .shopping-cart {
+        gap: 8px;
+        padding-left: 10px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    /* TITRES DES SECTIONS */
+
+    .section-header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+
+    /* ACCUEIL */
+
+    .hero-left {
+        min-height: 360px;
+        padding: 24px;
+    }
+
+    .hero-left h1 {
+        font-size: 34px;
+    }
+
+    .hero-right {
+        grid-template-columns: 1fr;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .products-grid,
+    .hot-deals-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-card > img,
+    .product-card > a > img {
+        height: 190px;
+    }
+
+    .featured-deal {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .featured-deal > img {
+        height: 280px;
+    }
+
+    .promotions {
+        grid-template-columns: 1fr;
+    }
+
+    .promo-card {
+        min-height: 420px;
+    }
+
+    .summer-sale {
+        min-height: 320px;
+        padding: 24px;
+    }
+
+    .summer-sale-content {
+        max-width: 100%;
+    }
+
+    .summer-sale-content h2 {
+        font-size: 36px;
+    }
+
+    .news-grid,
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-image img {
+        height: 240px;
+    }
+
+    /* BREADCRUMB */
+
+    .breadcrumb-nav {
+        min-height: 90px;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    /* BOUTIQUE */
+
+    .shop-section {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-sidebar {
+        width: 100%;
+    }
+
+    .sidebar-banner {
+        display: none;
+    }
+
+    .sale-products {
+        display: none;
+    }
+
+    .shop-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .shop-toolbar {
+        gap: 12px;
+    }
+
+    .product-actions {
+        opacity: 1;
+    }
+
+    /* DETAIL PRODUIT */
+
+    .product-detail-section {
+        gap: 24px;
+    }
+
+    .product-main-image img {
+        height: 350px;
+    }
+
+    .product-heading h1 {
+        font-size: 28px;
+    }
+
+    .product-tabs {
+        gap: 16px;
+    }
+
+    .product-tab {
+        font-size: 14px;
+    }
+
+    .related-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .related-products-grid .product-card > img,
+    .related-products-grid .product-card > a > img {
+        height: 190px;
+    }
+
+    /* PANIER */
+
+    .cart-section > h1 {
+        font-size: 28px;
+    }
+
+    .cart-table-container {
+        overflow-x: auto;
+    }
+
+    .cart-table {
+        min-width: 650px;
+    }
+
+    .cart-table th,
+    .cart-table td {
+        padding: 12px;
+    }
+
+    .cart-actions {
+        padding: 16px;
+    }
+
+    .coupon-form {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .cart-summary {
+        max-width: none;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-container {
+        padding: 24px;
+    }
+
+    .contact-map iframe {
+        height: 320px;
+    }
+
+    /* FOOTER */
+
+    .newsletter {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .newsletter-form {
+        max-width: none;
+    }
+
+    .newsletter .social-links {
+        justify-content: center;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .payment-methods {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+/* ========================================
+   PETITS TELEPHONES : 375px
+======================================== */
+
+@media screen and (max-width: 480px) {
+
+    /* HEADER */
+
+    .header-top {
+        font-size: 11px;
+    }
+
+    .location {
+        justify-content: center;
+    }
+
+    .header-middle {
+        gap: 16px;
+    }
+
+    .logo img {
+        width: 130px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .header-actions img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .cart-info p {
+        font-size: 10px;
+    }
+
+    .cart-info strong {
+        font-size: 12px;
+    }
+
+    .search-form button {
+        padding: 12px 16px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .telephone a {
+        font-size: 13px;
+    }
+
+    /* ACCUEIL */
+
+    .hero {
+        gap: 16px;
+    }
+
+    .hero-left {
+        min-height: 320px;
+        padding: 20px;
+    }
+
+    .hero-left h1 {
+        font-size: 28px;
+    }
+
+    .banner-summer,
+    .banner-deal {
+        padding: 20px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .section-header h2 {
+        font-size: 24px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .products-grid,
+    .hot-deals-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-card > img,
+    .product-card > a > img {
+        height: 150px;
+        padding: 6px;
+    }
+
+    .product-info {
+        padding: 10px 42px 12px 8px;
+    }
+
+    .product-info h3 {
+        font-size: 12px;
+    }
+
+    .product-price span,
+    .product-price del {
+        font-size: 13px;
+    }
+
+    .product-rating {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+    .add-to-cart {
+        width: 32px;
+        height: 32px;
+        right: 6px;
+        bottom: 16px;
+    }
+
+    .add-to-cart img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .sale-badge,
+    .stock-badge {
+        font-size: 11px;
+        top: 6px;
+        left: 6px;
+    }
+
+    .featured-deal > img {
+        height: 240px;
+    }
+
+    .countdown {
+        flex-wrap: wrap;
+    }
+
+    .promo-card {
+        min-height: 380px;
+    }
+
+    .summer-sale {
+        padding: 20px;
+    }
+
+    .summer-sale-content h2 {
+        font-size: 28px;
+    }
+
+    .partners-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .instagram-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* BOUTIQUE */
+
+    .shop-section {
+        margin-top: 24px;
+    }
+
+    .shop-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .sort-by select {
+        min-width: 130px;
+    }
+
+    .shop-products-grid .product-card > img,
+    .shop-products-grid .product-card > a > img {
+        height: 150px;
+        padding: 6px;
+    }
+
+    .product-actions {
+        top: 6px;
+        right: 6px;
+        gap: 5px;
+    }
+
+    .product-actions button {
+        width: 30px;
+        height: 30px;
+    }
+
+    .product-actions img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .pagination {
+        gap: 4px;
+    }
+
+    .page-number,
+    .pagination-arrow {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* DETAIL PRODUIT */
+
+    .product-gallery {
+        flex-direction: column;
+    }
+
+    .product-main-image {
+        width: 100%;
+        order: -1;
+    }
+
+    .product-main-image img {
+        height: 280px;
+    }
+
+    .product-thumbnails {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .thumbnail {
+        width: 52px;
+        height: 52px;
+    }
+
+    .gallery-arrow {
+        display: none;
+    }
+
+    .product-heading h1 {
+        font-size: 24px;
+    }
+
+    .product-review {
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .brand-share {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .product-purchase {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .product-purchase .btn-add-cart {
+        flex-basis: 100%;
+        order: 3;
+        font-size: 14px;
+    }
+
+    .product-tabs {
+        gap: 10px;
+    }
+
+    .product-tab {
+        font-size: 12px;
+        padding: 12px 4px;
+    }
+
+    .product-video img {
+        height: 220px;
+    }
+
+    .product-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .related-products > h2 {
+        font-size: 26px;
+    }
+
+    .related-products-grid .product-card > img,
+    .related-products-grid .product-card > a > img {
+        height: 150px;
+    }
+
+    /* PANIER */
+
+    .cart-section > h1 {
+        font-size: 24px;
+    }
+
+    .cart-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .return-shop,
+    .update-cart {
+        width: 100%;
+    }
+
+    .coupon-form label {
+        font-size: 18px;
+    }
+
+    .coupon-input input {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .coupon-input button {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+
+    .cart-summary {
+        padding: 20px;
+    }
+
+    /* CONTACT */
+
+    .contact-form-container {
+        padding: 20px;
+    }
+
+    .contact-form-container h1 {
+        font-size: 26px;
+    }
+
+    .contact-form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .send-message {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contact-map iframe {
+        height: 280px;
+    }
+
+    /* FOOTER */
+
+    .newsletter {
+        padding: 30px 15px;
+    }
+
+    .newsletter-info h2 {
+        font-size: 22px;
+    }
+
+    .newsletter-form input {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .newsletter-form button {
+        padding: 12px 18px;
+        font-size: 12px;
+    }
+
+    .footer-top {
+        padding: 40px 15px;
+        gap: 24px 16px;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+    }
+
+    .footer-column a {
+        font-size: 13px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
+
 
