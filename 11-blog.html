@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ecobazar - Blog</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="inner-page">
+
+    <!-- ========== HEADER ========== -->
+
+    <header class="header">
+
+        <div class="header-top">
+
+            <div class="location">
+
+                <img src="images/icones/location.svg" alt="Location">
+
+                <p>
+                    Store Location: Lincoln - 344, Illinois, Chicago, USA
+                </p>
+
+            </div>
+
+            <div class="header-options">
+
+                <select name="language" aria-label="Language">
+
+                    <option value="en">Eng</option>
+                    <option value="fr">Fr</option>
+
+                </select>
+
+                <select name="currency" aria-label="Currency">
+
+                    <option value="usd">USD</option>
+                    <option value="eur">EUR</option>
+
+                </select>
+
+                <div class="account">
+
+                    <a href="06-connexion.html">Sign In</a>
+
+                    <span>/</span>
+
+                    <a href="07-inscription.html">Sign Up</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- HEADER MIDDLE -->
+
+        <div class="header-middle">
+
+            <div class="logo">
+
+                <a href="index.html">
+
+                    <img src="images/logos/logo-shopery.jpg" alt="Ecobazar">
+
+                </a>
+
+            </div>
+
+            <form class="search-form">
+
+                <img src="images/icones/Search.svg" alt="">
+
+                <input type="search" name="search" placeholder="Search" aria-label="Search">
+
+                <button type="submit">Search</button>
+
+            </form>
+
+            <div class="header-actions">
+
+                <a href="09-favoris.html" aria-label="Wishlist">
+
+                    <img src="images/icones/Heart.svg" alt="Favorites">
+
+                </a>
+
+                <a href="cart.html" class="shopping-cart">
+
+                    <img src="images/icones/shopping-bag.svg" alt="Shopping cart">
+
+                    <div class="cart-info">
+
+                        <p>Shopping cart:</p>
+
+                        <strong>$57.00</strong>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- HEADER BOTTOM -->
+
+        <div class="header-bottom">
+
+            <div class="container">
+
+                <nav class="navigation">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="02-boutique.html">Shop</a>
+
+                    <details class="pages-menu">
+
+                        <summary>
+                            Pages
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </summary>
+
+                        <div class="pages-dropdown">
+
+                            <a href="06-connexion.html">My Account</a>
+
+                            <a href="06-connexion.html">Sign In</a>
+
+                            <a href="07-inscription.html">Sign Up</a>
+
+                            <a href="09-favoris.html">Wishlist</a>
+
+                            <a href="cart.html">Shopping Cart</a>
+
+                            <a href="08-paiement.html">Checkout</a>
+
+                        </div>
+
+                    </details>
+
+                    <a href="11-blog.html" class="active" aria-current="page">
+
+                        Blog
+
+                    </a>
+
+                    <a href="10-about.html">About Us</a>
+
+                    <a href="05-contact.html">Contact Us</a>
+
+                </nav>
+
+                <div class="telephone">
+
+                    <img src="images/icones/phone.svg" alt="">
+
+                    <a href="tel:+12195550114">
+
+                        (219) 555-0114
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ========== MAIN ========== -->
+
+    <main>
+
+        <!-- BREADCRUMB -->
+
+        <section class="breadcrumb">
+
+            <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+
+                <a href="index.html">
+
+                    <img src="images/icones/home.svg" alt="Home">
+
+                </a>
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+                <span class="breadcrumb-active" aria-current="page">
+
+                    Blog
+
+                </span>
+
+            </nav>
+
+        </section>
+
+        <!-- ========== BLOG ========== -->
+
+        <section class="blog-section">
+
+            <div class="container">
+
+                <div class="blog-layout">
+
+                    <!-- SIDEBAR -->
+
+                    <aside class="blog-sidebar">
+
+                        <button type="button" class="blog-filter-button">
+
+                            Filter
+
+                            <i class="fa-solid fa-sliders"></i>
+
+                        </button>
+
+                        <!-- SEARCH -->
+
+                        <form class="blog-search">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input type="search" name="blog-search" placeholder="Search..."
+                                aria-label="Search articles">
+
+                        </form>
+
+                        <!-- CATEGORIES -->
+
+                        <div class="blog-sidebar-block">
+
+                            <h2>Top Categories</h2>
+
+                            <ul class="blog-categories">
+
+                                <li>
+                                    <a href="#">Fresh Fruit</a>
+                                    <span>(134)</span>
+                                </li>
+
+                                <li>
+                                    <a href="#">Vegetables</a>
+                                    <span>(150)</span>
+                                </li>
+
+                                <li>
+                                    <a href="#">Cooking</a>
+                                    <span>(54)</span>
+                                </li>
+
+                                <li>
+                                    <a href="#">Snacks</a>
+                                    <span>(47)</span>
+                                </li>
+
+                                <li>
+                                    <a href="#">Beverages</a>
+                                    <span>(43)</span>
+                                </li>
+
+                                <li>
+                                    <a href="#">Beauty &amp; Health</a>
+                                    <span>(38)</span>
+                                </li>
+
+                                <li>
+                                    <a href="#">Bread &amp; Bakery</a>
+                                    <span>(15)</span>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                        <!-- POPULAR TAGS -->
+
+                        <div class="blog-sidebar-block">
+
+                            <h2>Popular Tag</h2>
+
+                            <div class="blog-tags">
+
+                                <a href="#">Healthy</a>
+
+                                <a href="#">Low fat</a>
+
+                                <a href="#">Vegetarian</a>
+
+                                <a href="#">Bread</a>
+
+                                <a href="#">Kid foods</a>
+
+                                <a href="#">Vitamins</a>
+
+                                <a href="#">Snacks</a>
+
+                                <a href="#">Tiffin</a>
+
+                                <a href="#">Meat</a>
+
+                                <a href="#">Lunch</a>
+
+                                <a href="#">Dinner</a>
+
+                            </div>
+
+                        </div>
+
+                        <!-- GALLERY -->
+
+                        <div class="blog-sidebar-block">
+
+                            <h2>Our Gallery</h2>
+
+                            <div class="blog-gallery">
+
+                                <img src="images/blog/blog-3.jpg" alt="Fresh vegetables">
+
+                                <img src="images/blog/gallery-1.jpg" alt="Broccoli">
+
+                                <img src="images/blog/news-3.jpg" alt="Vegetable salad">
+
+                                <img src="images/blog/blog-5.jpg" alt="Fresh peppers">
+
+                                <img src="images/blog/gallery-2.jpg" alt="Carrots">
+
+                                <img src="images/blog/gallery-3.jpg" alt="Asparagus">
+
+                                <img src="images/blog/blog-7.jpg" alt="Oranges">
+
+                                <img src="images/blog/gallery-4.jpg" alt="Cucumber">
+
+                            </div>
+
+                        </div>
+
+                        <!-- RECENT ARTICLES -->
+
+                        <div class="blog-sidebar-block">
+
+                            <h2>Recently Added</h2>
+
+                            <article class="blog-recent-item">
+
+                                <img src="images/blog/gallery-5.jpg" alt="Fresh mango">
+
+                                <div>
+
+                                    <h3>Discover delicious fresh mangoes.</h3>
+
+                                    <p>
+
+                                        <i class="fa-regular fa-calendar"></i>
+
+                                        Apr 25, 2021
+
+                                    </p>
+
+                                </div>
+
+                            </article>
+
+                            <article class="blog-recent-item">
+
+                                <img src="images/blog/blog-7.jpg" alt="Fresh oranges">
+
+                                <div>
+
+                                    <h3>Fresh oranges for your everyday meals.</h3>
+
+                                    <p>
+
+                                        <i class="fa-regular fa-calendar"></i>
+
+                                        Apr 25, 2021
+
+                                    </p>
+
+                                </div>
+
+                            </article>
+
+                            <article class="blog-recent-item">
+
+                                <img src="images/blog/gallery-6.jpg" alt="Blueberries">
+
+                                <div>
+
+                                    <h3>Discover the taste of fresh blueberries.</h3>
+
+                                    <p>
+
+                                        <i class="fa-regular fa-calendar"></i>
+
+                                        Apr 25, 2021
+
+                                    </p>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                    </aside>
+
+                    <!-- BLOG CONTENT -->
+
+                    <div class="blog-content">
+
+                        <div class="blog-toolbar">
+
+                            <div class="blog-sort">
+
+                                <label for="blog-sort">Sort by:</label>
+
+                                <select id="blog-sort">
+
+                                    <option value="latest">Latest</option>
+
+                                    <option value="oldest">Oldest</option>
+
+                                    <option value="popular">Popular</option>
+
+                                </select>
+
+                            </div>
+
+                            <p>
+
+                                <strong>10</strong> Results Found
+
+                            </p>
+
+                        </div>
+
+                        <div class="news-grid blog-news-grid">
+
+                            <!-- ARTICLE 1 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-1.jpg" alt="Fresh citrus fruits">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Discover the freshness and flavor
+                                        of seasonal citrus fruits.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 2 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-2.jpg" alt="Fresh lemon">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Creative ways to use fresh lemons
+                                        in your kitchen.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 3 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-3.jpg" alt="Fresh organic vegetables">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Fresh organic vegetables for
+                                        delicious everyday recipes.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 4 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-4.jpg" alt="Fresh vegetable market">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Explore the variety of products
+                                        available at our organic market.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 5 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-5.jpg" alt="Fresh bell peppers">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Add color and flavor to your meals
+                                        with fresh bell peppers.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 6 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-6.jpg" alt="Fresh mandarin">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Enjoy the sweet and refreshing
+                                        taste of fresh mandarins.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 7 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-7.jpg" alt="Fresh oranges">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Freshly selected oranges
+                                        directly from our farmers.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 8 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-8.jpg" alt="Fresh strawberry">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Discover our sweet and naturally
+                                        delicious strawberries.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 9 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/blog-9.jpg" alt="Green apples">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        From the orchard to your table:
+                                        discover our green apples.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                            <!-- ARTICLE 10 -->
+
+                            <article class="news-card">
+
+                                <div class="news-image">
+
+                                    <img src="images/blog/news-1.jpg" alt="Fresh orange slices">
+
+                                    <div class="news-date">
+
+                                        <strong>18</strong>
+                                        <span>Nov</span>
+
+                                    </div>
+
+                                </div>
+
+                                <div class="news-content">
+
+                                    <div class="news-meta">
+
+                                        <span>
+                                            <i class="fa-solid fa-tag"></i>
+                                            Food
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-user"></i>
+                                            By Admin
+                                        </span>
+
+                                        <span>
+                                            <i class="fa-regular fa-comment"></i>
+                                            65 Comments
+                                        </span>
+
+                                    </div>
+
+                                    <h3>
+                                        Prepare refreshing drinks
+                                        with our fresh oranges.
+                                    </h3>
+
+                                    <a href="#" class="read-more">
+
+                                        Read More <span>&rarr;</span>
+
+                                    </a>
+
+                                </div>
+
+                            </article>
+
+                        </div>
+
+                        <!-- PAGINATION -->
+
+                        <nav class="blog-pagination" aria-label="Blog pages">
+
+                            <button type="button" aria-label="Previous page" disabled>
+
+                                <i class="fa-solid fa-chevron-left"></i>
+
+                            </button>
+
+                            <a href="11-blog.html" class="active" aria-current="page">
+
+                                1
+
+                            </a>
+
+                            <button type="button" aria-label="Next page" disabled>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </button>
+
+                        </nav>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+
+    <footer class="footer">
+
+        <!-- NEWSLETTER -->
+
+        <section class="newsletter">
+
+            <div class="newsletter-info">
+
+                <h2>Subscribe to our Newsletter</h2>
+
+                <p>
+                    Pellentesque eu nibh eget mauris congue mattis
+                    mattis nec tellus. Phasellus imperdiet elit eu magna.
+                </p>
+
+            </div>
+
+            <form class="newsletter-form">
+
+                <input type="email" name="email" placeholder="Your email address" aria-label="Your email address"
+                    required>
+
+                <button type="submit">Subscribe</button>
+
+            </form>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Facebook">
+
+                    <i class="fa-brands fa-facebook-f"></i>
+
+                </a>
+
+                <a href="#" aria-label="Twitter">
+
+                    <i class="fa-brands fa-twitter"></i>
+
+                </a>
+
+                <a href="#" aria-label="Pinterest">
+
+                    <i class="fa-brands fa-pinterest-p"></i>
+
+                </a>
+
+                <a href="#" aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER TOP -->
+
+        <div class="footer-top">
+
+            <div class="footer-about">
+
+                <a href="index.html">
+
+                    <img src="images/logos/logo-shopery.jpg" alt="Ecobazar">
+
+                </a>
+
+                <p>
+                    Morbi cursus porttitor enim lobortis molestie.
+                    Duis gravida turpis dui, eget bibendum magna
+                    congue nec.
+                </p>
+
+                <div class="footer-contact">
+
+                    <a href="tel:+12195550114">
+
+                        (219) 555-0114
+
+                    </a>
+
+                    <span>or</span>
+
+                    <a href="mailto:Proxy@gmail.com">
+
+                        Proxy@gmail.com
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>My Account</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="06-connexion.html">My Account</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Order History</a>
+                    </li>
+
+                    <li>
+                        <a href="cart.html">Shopping Cart</a>
+                    </li>
+
+                    <li>
+                        <a href="09-favoris.html">Wishlist</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Helps</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="05-contact.html">Contact</a>
+                    </li>
+
+                    <li>
+                        <a href="#">FAQs</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Terms &amp; Conditions</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Privacy Policy</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Proxy</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="10-about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">Shop</a>
+                    </li>
+
+                    <li>
+                        <a href="03-produit.html">Product</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Track Order</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Categories</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Fruit &amp; Vegetables
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Meat &amp; Fish
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Bread &amp; Bakery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="02-boutique.html">
+                            Beauty &amp; Health
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                Ecobazar eCommerce &copy; 2021.
+                All Rights Reserved
+            </p>
+
+            <div class="payment-methods">
+
+                <img src="images/logos/apple-pay.svg" alt="Apple Pay">
+
+                <img src="images/logos/visa.svg" alt="Visa">
+
+                <img src="images/logos/discover.svg" alt="Discover">
+
+                <img src="images/logos/mastercard.svg" alt="Mastercard">
+
+                <img src="images/logos/payment-secure.svg" alt="Secure Payment">
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
