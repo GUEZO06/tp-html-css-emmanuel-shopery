@@ -572,8 +572,8 @@ Le développement a été organisé progressivement :
 - Ajout des pages supplémentaires.
 - Rédaction du README.md.
 
-L'objectif final est de disposer de 25 commits
-permettant de suivre l'évolution du projet.
+L'historique Git contient plus de 25 commits permettant
+de suivre les différentes étapes du développement.
 
 ## 16. Améliorations possibles
 
@@ -598,6 +598,47 @@ Niveau : Première année
 Projet : TP HTML et CSS
 
 Sujet 14 : Shopery
+
+## Vérification de la qualité du site
+
+### Analyse Lighthouse
+
+Une analyse Lighthouse a été réalisée sur la page
+d'accueil du site déployé sur Vercel.
+
+| Critère | Score |
+| --- | --- |
+| Performance | 95/100 |
+| Accessibilité | 96/100 |
+| Bonnes pratiques | 96/100 |
+| SEO | 54/100 |
+
+Le score d'accessibilité de la page d'accueil dépasse
+le minimum de 90/100 demandé pour le projet.
+
+Ces résultats correspondent à l'analyse effectuée
+le 28 décembre 2026, avant les améliorations SEO.
+
+### Validation W3C
+
+La validation HTML n'a pas pu être réalisée,
+car le validateur W3C était temporairement
+indisponible le 28 décembre 2026.
+
+Une nouvelle vérification devra être effectuée
+lorsque le service sera de nouveau accessible.
+
+### Gestion des branches Git
+
+Deux branches de travail ont été utilisées
+pour apporter des améliorations au projet :
+
+- amelioration-seo : amélioration des descriptions des pages.
+- documentation : mise à jour du README et des résultats
+  de vérification.
+
+Ces branches ont ensuite été fusionnées
+dans la branche principale main.
 
 ## 18. Conclusion
 
