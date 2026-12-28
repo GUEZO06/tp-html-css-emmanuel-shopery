@@ -1,0 +1,22 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuration de VS Code
+.vscode/
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+
+# Fichiers confidentiels
+.env
+.env.*
+
+# Dépendances JavaScript
+node_modules/
+
+# Configuration Vercel
+.vercel/

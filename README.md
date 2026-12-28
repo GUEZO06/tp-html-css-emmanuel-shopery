@@ -25,8 +25,7 @@ principalement le HTML et le CSS.
 
 
 ## 3. Lien du site
-
-Lien Vercel : À compléter après le déploiement.
+https://tp-html-css-emmanuel-shopery.vercel.app/
 
 ## 4. Objectifs du projet
 
